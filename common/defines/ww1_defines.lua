@@ -133,3 +133,35 @@ NDefines.NAir.AIR_MORE_GROUND_CREWS_COST = 0.0				-- CP cost to maintain more gr
 NDefines.NAir.AIR_MORE_GROUND_CREWS_BOOST = 0.0					-- Efficienct boost for more ground crews
 
 NDefines.NMilitary.PREFERRED_TACTIC_COMMAND_POWER_COST = 0	   -- command point cost for changing preferred tactic
+NDefines.NMilitary.LAND_EQUIPMENT_BASE_COST = 8					-- Cost in XP to upgrade a piece of equipment one level is base + ( total levels * ramp )
+NDefines.NMilitary.LAND_EQUIPMENT_RAMP_COST = 2
+
+-- Tank Divisions Added
+NDefines.NMilitary.ARMOR_VS_AVERAGE = 0.3			                -- how to weight in highest armor & pen vs the division average
+NDefines.NMilitary.PEN_VS_AVERAGE = 0.3  -- BOTH CHANGED FROM 0.4
+NDefines.NMilitary.PIERCING_THRESHOLDS = {	-- Our piercing / their armor must be this value to deal damage fraction equal to the index in the array below [higher number = higher penetration]. If armor is 0, 1.00 will be returned.
+1.00,
+0.90,
+0.80,				
+0.70,
+0.60,		
+0.50,
+0.40,
+0.30,
+0.20,
+0.15,			
+0.10, --there isn't much point setting this higher than 0
+}
+NDefines.NMilitary.PIERCING_THRESHOLD_DAMAGE_VALUES = {	-- 0 armor will always receive maximum damage (so add overmatching at your own peril). the system expects at least 2 values, with no upper limit.
+1.00,
+0.90,
+0.80,				
+0.70,
+0.60,		
+0.50,
+0.40,
+0.30,
+0.20,
+0.15,			
+0.10, --there isn't much point setting this higher than 0
+}
