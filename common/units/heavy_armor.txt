@@ -11,11 +11,11 @@ sub_units = {
 
 		type = {
 			armor
-			support
+			# support
 		}
 		
-		regimental = no
-		group = support
+		# regimental = no
+		group = armor
 		
 		categories = {
 			category_tanks
@@ -24,6 +24,7 @@ sub_units = {
 			category_army
 		}
 
+		combat_width = 2
 
 		forest = {
 			movement = -0.10
@@ -78,7 +79,7 @@ sub_units = {
 		
 		suppression = 2.5	
 		
-		same_support_type = armor
+		# same_support_type = armor
 	}
 
 	
