@@ -465,41 +465,30 @@ ENG_rsaf_enfield_organization = {
 			tag = CAN
 			tag = RAJ
 			tag = AST
-			AND = {
-				tag = GRE
-				has_dlc = "Battle for the Bosporus"
-			}
-			AND = {
-				OR = {
-					original_TAG = LAT
-					original_TAG = LIT
-					original_TAG = EST
-				}
-				has_dlc = "No Step Back"
-			}
 		}
 	}
 
 	available = {
 		# When in a Foreign MIO, countries need to be at peace with original country
-		IF = {
-			limit = {
-				FROM = { NOT = { original_tag = ENG } }
-			}
-			FROM = { NOT = { has_war_with = ENG } }
-		}
+		# IF = {
+		# 	limit = {
+		# 		FROM = { NOT = { original_tag = ENG } }
+		# 	}
+		# 	FROM = { NOT = { has_war_with = ENG } }
+		# }
 
-		if = {
-			limit = {
-				FROM = {
-					OR = {
-						original_TAG = LAT
-						original_TAG = LIT
-						original_TAG = EST
-					}
-				}
-			}
-		}
+		# if = {
+		# 	limit = {
+		# 		FROM = {
+		# 			OR = {
+		# 				original_TAG = LAT
+		# 				original_TAG = LIT
+		# 				original_TAG = EST
+		# 			}
+		# 		}
+		# 	}
+		# }
+		always = yes
 	}
 
 	override_trait = { 
@@ -543,13 +532,9 @@ ENG_vauxhall_automotive_organization = {
 		OR = {
 			tag = ENG
 			tag = RAJ
-			AND = {
-				tag = AST
-				tag = RAJ
-			}
-				AND = {
-				tag = PER
-			}
+			tag = AST
+			tag = RAJ
+
 		}
 	}
 	
@@ -575,22 +560,12 @@ ENG_royal_arsenal_organization = {
 			tag = SAF
 			tag = FRA
 			tag = RAJ
-			AND = {
-				tag = AST
-			}
-				AND = {
-				tag = PER
-			}
+			tag = AST
 		}
 	}
 
 	available = {
 		# When in a Foreign MIO, countries need to be at peace with original country
-		IF = {
-			limit = {
-				FROM = { NOT = { original_tag = ENG } }
-			}
-			FROM = { NOT = { has_war_with = ENG } }
-		}
+		always = yes
 	}
 }
