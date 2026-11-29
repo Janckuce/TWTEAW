@@ -147,18 +147,8 @@ sub_units = {
 		weight = 0.1
 		supply_consumption = 0.02
 		
-		entrenchment = 2
-		
 		battalion_mult = {
-			category = category_light_infantry
-			max_organisation = 32
-			default_morale = 0.32
-			max_strength = 12
-			add = yes
-		}
-
-		battalion_mult = {
-			category = category_cavalry
+			category = category_front_line
 			max_organisation = 32
 			default_morale = 0.32
 			max_strength = 12
@@ -167,9 +157,7 @@ sub_units = {
 
 		battalion_mult = {
 			category = category_line_artillery
-			max_organisation = 20
-			default_morale = 0.05
-			max_strength = 2
+			max_organisation = -20
 			add = yes
 		}
 		

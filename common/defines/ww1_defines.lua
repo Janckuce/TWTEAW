@@ -137,7 +137,7 @@ NDefines.NMilitary.LAND_EQUIPMENT_BASE_COST = 8					-- Cost in XP to upgrade a p
 NDefines.NMilitary.LAND_EQUIPMENT_RAMP_COST = 2
 
 -- Tank Divisions Added
-NDefines.NMilitary.ARMOR_VS_AVERAGE = 0.3			                -- how to weight in highest armor & pen vs the division average
+NDefines.NMilitary.ARMOR_VS_AVERAGE = 0.5			                -- how to weight in highest armor & pen vs the division average
 NDefines.NMilitary.PEN_VS_AVERAGE = 0.3  -- BOTH CHANGED FROM 0.4
 NDefines.NMilitary.PIERCING_THRESHOLDS = {	-- Our piercing / their armor must be this value to deal damage fraction equal to the index in the array below [higher number = higher penetration]. If armor is 0, 1.00 will be returned.
 1.00,

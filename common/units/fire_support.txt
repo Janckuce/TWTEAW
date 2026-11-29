@@ -112,20 +112,21 @@ sub_units = {
 		}
 		battalion_mult = {
 			category = category_special_forces
-			defense = -0.33
+			defense = -0.20
 			breakthrough = 0.5
-			soft_attack = 0.6
-			hardness = 3
+			# soft_attack = 0.5
+			max_strength = 0.5
+			# hardness = 3
 			multiply = yes
 		}
-		battalion_mult = {
-			category = category_special_forces
-			max_organisation = -20
-			add = yes
-		}
+		# battalion_mult = {
+		# 	category = category_special_forces
+		# 	max_organisation = 10
+		# 	add = yes
+		# }
 
 		fort = {
-			attack = 0.10
+			attack = 0.05
 		}
 
 		can_be_parachuted = no
