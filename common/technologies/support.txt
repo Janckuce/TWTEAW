@@ -346,6 +346,7 @@ technologies = {
 	tech_recon = {
 
 		enable_subunits = {
+			signal_company
 			recon
 			hq_recon
 		}
@@ -779,12 +780,13 @@ technologies = {
 				supply_consumption = -0.01
 				add = yes
 			}
+			battalion_mult = {
+				category = category_tanks
+				supply_consumption = -0.02
+				add = yes
+			}
 		}
-		enable_equipment_modules = {
-			easy_maintenance
-		}
-		
-		
+
 		path = {
 			leads_to_tech = tech_maintenance_company3
 			research_cost_coeff = 1

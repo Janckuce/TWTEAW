@@ -907,8 +907,10 @@ technologies = {
 	ww1_hand_grenade1 = {
 	    
 		special_forces_support = {
-			fort = {
-				attack = 0.05
+			battalion_mult = {
+				category = category_special_forces
+				breakthrough = 0.2
+				add = multiply
 			}
 		}
 
@@ -947,8 +949,11 @@ technologies = {
 	ww1_hand_grenade2 = {
 	    
 		special_forces_support = {
-			fort = {
-				attack = 0.05
+			battalion_mult = {
+				category = category_special_forces
+				breakthrough = 0.1
+				soft_attack = 0.15
+				add = multiply
 			}
 		}
 		

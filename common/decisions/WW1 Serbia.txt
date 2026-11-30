@@ -25,8 +25,10 @@ SER_Technological_Advancements = {
 			can_research = ww1_antiair_equipment1
 		}
 		complete_effect = {
-			set_technology = {
-				ww1_antiair_equipment1 = 1
+			add_tech_bonus = {
+				category = cat_anti_air
+				bonus = 1
+				uses = 1
 			}
 		}
 	}
@@ -44,7 +46,7 @@ SER_Technological_Advancements = {
 		complete_effect = {
 			add_tech_bonus = {
 				category = armor
-				bonus = 1
+				bonus = 0.8
 				uses = 2
 			}
 		}
@@ -221,16 +223,17 @@ SER_Chetnik_Recruitment = {
 		}
 	}
 }
-SER_annex_greece = {
+SER_annex_greece = { 
 	SER_annex_greeks = {
+	icon = GFX_decision_generic_confiscation
 
 	allowed = {
 		tag = SER
 	}
 	available = {
 		has_capitulated = yes
-		ROM = {
-			has_capitulated = yes
+		BUL = {
+			has_war = yes
 		}
 	}
 	complete_effect = {

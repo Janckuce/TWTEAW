@@ -1377,6 +1377,27 @@ GER_Naval_Blockade = {
 
 		}
 	}
+
+	GER_give_GCG_manpower = { 
+		icon = GFX_decision_generic_belgian_colonial_helmet
+		visible = {
+			always = yes
+		}
+		available = {
+			has_manpower > 100000
+		}
+		fire_only_once = no
+		
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			add_manpower = -100000
+			GCG = {
+				add_manpower = 100000
+			}
+		}
+  	}
 }
 
 GER_Annex_Subjects_Descision_Catagory = {
