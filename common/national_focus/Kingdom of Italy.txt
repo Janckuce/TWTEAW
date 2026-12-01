@@ -1163,6 +1163,16 @@ focus_tree = {
 			if = {
 				limit = {
 					550 = {
+						compliance < 65
+					}
+				}
+				550 = {
+					set_compliance = 65 # just in case it goes below that before the focus is done for whatever reason; high enough for the volunteer program effect
+				}
+			}
+			if = {
+				limit = {
+					550 = {
 						infrastructure < 5
 					}
 				}
@@ -1206,6 +1216,16 @@ focus_tree = {
 					type = industrial_complex
 					level = 4
 					instant_build = yes
+				}
+			}
+			if = {
+				limit = {
+					559 = {
+						compliance < 65
+					}
+				}
+				559 = {
+					set_compliance = 65# just in case it goes below that before the focus is done for whatever reason; high enough for the volunteer program effect
 				}
 			}
 			if = {
@@ -1261,6 +1281,7 @@ focus_tree = {
 					level = 2
 					instant_build = yes
 				}
+				set_compliance = 65 # high enough for the volunteer program effect
 			}
 			if = {
 				limit = {
@@ -1283,6 +1304,7 @@ focus_tree = {
 					level = 2
 					instant_build = yes
 				}
+				set_compliance = 65 # high enough for the volunteer program effect
 			}
 			if = {
 				limit = {
@@ -1311,7 +1333,7 @@ focus_tree = {
 		}
 		x = 0
 		y = 1
-		cost = 1
+		cost = 4
 
 		bypass = {
 			#
@@ -1321,6 +1343,12 @@ focus_tree = {
 		
 		completion_reward = {
 			add_ideas = ITA_idea_Model_Colonial_Overlord
+			# get cores so the factories count for something
+			add_state_core = 550
+			add_state_core = 559
+			add_state_core = 448
+			add_state_core = 451
+
 		}
 	}
 	
@@ -1351,6 +1379,17 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = ITA_idea_Cyrenaica_Catastrophe
 			remove_ideas = ITA_idea_italian_colonies
+			# extreme ideologies gain support as people percieve the elected gov't as weak
+			add_popularity = {
+				ideology = communism
+				popularity = 0.1
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.15
+			}
+			add_stability = -0.05
+			add_political_power = -75
 		}
 	}
 
@@ -1364,7 +1403,7 @@ focus_tree = {
 		}
 		x = 0
 		y = 1
-		cost = 2
+		cost = 10
 
 		bypass = {
 			#
