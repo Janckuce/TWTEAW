@@ -18,12 +18,8 @@ GER_porsche_organization = {
 			tag = GER 
 			tag = YEM
 			tag = GCG
-			AND = {
-				tag = BUL
-			}
-				AND = {
-				tag = TUR
-			}
+			tag = BUL
+			tag = TUR
 		}
 	}
 
@@ -47,10 +43,10 @@ GER_man_organization = {
 	allowed = {	
 		OR = {
 			tag = GER 
+			tag = YEM
 			tag = GCG
-			AND = {
-				tag = BUL
-			}
+			tag = BUL
+			tag = TUR
 		}
 	}
 	
@@ -71,7 +67,13 @@ GER_daimler_benz_organization = {
 	icon = GFX_idea_generic_tank_manufacturer_2 # TODO change
 	
 	allowed = {	
-		tag = GER 
+		OR = {
+			tag = GER 
+			tag = YEM
+			tag = GCG
+			tag = BUL
+			tag = TUR
+		}
 	}
 
 	tree_header_text = {
