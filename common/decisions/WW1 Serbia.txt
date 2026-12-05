@@ -238,14 +238,15 @@ SER_annex_greece = {
 	}
 	complete_effect = {
 		every_state = {
-				limit = {
-					is_controlled_by = GRE
-				}
-				add_core_of = SER
+			limit = {
+				is_controlled_by = GRE
 			}
+			add_core_of = SER
+		}
 		annex_country = {
 			target = GRE
 		}
+		set_capital = { state = 47 }
 		BUL = {
 			division_template = {
 				name = "Granichna Armiya"

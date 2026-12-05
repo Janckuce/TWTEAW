@@ -150,11 +150,17 @@ AUS_power_balance = {
 				# power_balance_weekly = -0.03
 			}
 			on_activate = {
-				RUS = {
-					retire_country_leader = yes
-					country_event = { hours = 6 id = ww1_russia.3 }
-					country_event = { id = ww1_russia.4 days = 20 }
+				hidden_effect = {
+					remove_ideas = RUS_army_collapse5
 				}
+				RUS = {
+					add_ideas = RUS_army_collapse6
+				}
+				# RUS = {
+				# 	retire_country_leader = yes
+				# 	country_event = { hours = 6 id = ww1_russia.3 }
+				# 	country_event = { id = ww1_russia.4 days = 20 }
+				# }
 			}
 		}
 	}

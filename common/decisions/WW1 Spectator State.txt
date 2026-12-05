@@ -1505,49 +1505,33 @@ ORO_spectator_state = {
 	# 	}
 	# }
 
-	# RUS_october_revolution = {
-	# 	allowed = {
-	# 		original_tag = ORO
-	# 	}
-	# 	visible = {
-	# 		always = yes
-	# 	}
+	RUS_october_revolution = {
+		allowed = {
+			original_tag = ORO
+		}
+		visible = {
+			always = yes
+		}
 
-	# 	available = {
-	# 		RUS = {
-	# 			has_country_flag = RUS_provisional_government_flag
-	# 		}
-	# 		AND = {
-	# 			RUS = {
-	# 				has_war_with = GER
-	# 			}
-	# 			OR = {
-	# 				RUS = {
-	# 					has_country_flag = RUS_rapid_army_collapse
-	# 				}
-	# 				RUS = {
-	# 					NOT ={
-	# 						controls_state = 206 #Minsk
-	# 						controls_state = 202 #Kyiv
-	# 					}
-	# 				}
-	# 			}
-	# 		}
-	# 	}
+		available = {
+			RUS = {
+				has_idea = RUS_army_collapse6
+			}
+		}
 
-	# 	complete_effect = {
-	# 		RUS = {
-	# 			retire_country_leader = yes
-	# 			country_event = { hours = 6 id = ww1_russia.3 }
-	# 			country_event = { id = ww1_russia.4 days = 20 }
-	# 		}
-	# 	}
-	# 	fire_only_once = yes
+		complete_effect = {
+			RUS = {
+				retire_country_leader = yes
+				country_event = { hours = 6 id = ww1_russia.3 }
+				country_event = { id = ww1_russia.4 days = 2 }
+			}
+		}
+		fire_only_once = yes
 
-	# 	ai_will_do = {
-	# 		factor = 10000
-	# 	}
-	# }
+		ai_will_do = {
+			factor = 10000
+		}
+	}
 
 	mona_lisa_steal = {
 		allowed = {
