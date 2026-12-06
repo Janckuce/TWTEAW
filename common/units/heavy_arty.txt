@@ -1,43 +1,43 @@
 sub_units = {
 
-heavy_artillery_brigade = {
-	sprite = artillery
-	map_icon_category = infantry
-	priority = 4000
-	active = yes
-	
-	type = {
-			infantry
-	}
-	
-	group = combat_support
-		
-	categories = {
-		category_front_line
-		category_army
-		category_line_artillery
-		category_artillery																	
-	}
-	
-	combat_width = 3
-	
-	manpower = 750
+	heavy_artillery_brigade = {
+		sprite = artillery
+		map_icon_category = infantry
+		priority = 4000
+		active = yes
 
-	essential = {
-		heavy_artillery_equipment
-	}
-	need = { 
-	    heavy_artillery_equipment = 36
-		Large_caliber_shell = 72
-	}
-	
-	max_strength = 10
-	max_organisation = 5
-	default_morale = 0.1
-	training_time = 120
-	weight = 5
-	
-	supply_consumption = 0.3
+		type = {
+				infantry
+		}
+
+		group = combat_support
+
+		categories = {
+			category_front_line
+			category_army
+			category_line_artillery
+			category_artillery
+		}
+
+		combat_width = 3
+
+		manpower = 750
+
+		essential = {
+			heavy_artillery_equipment
+		}
+		need = {
+			heavy_artillery_equipment = 36
+			Large_caliber_shell = 72
+		}
+
+		max_strength = 10
+		max_organisation = 5
+		default_morale = 0.1
+		training_time = 120
+		weight = 5
+
+		supply_consumption = 0.3
 
 		plains = {
 			defence = -0.2
@@ -81,9 +81,12 @@ heavy_artillery_brigade = {
 			defence = -0.4
 		}
 
+		# Per hoi4 wiki @ https://hoi4.paradoxwikis.com/Terrain: For fort adjusters, the attack value modifiers the attacker's soft and
+		# hard attack, and the defense value modifiers the attacker's breakthrough and the defender's defense.
+		# It makes little sense to give heavy arty a bonus to defending forts
+		# Hence, slight increase to the attack value to replace the intended breakthrough
 		fort = {
-			attack = 0.5
-			breakthrough = 0.1
+			attack = 0.55 # was 0.5
 		}
 
 		river = {

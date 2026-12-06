@@ -1609,16 +1609,18 @@ focus_tree = {
 		relative_position_id = ROM_Reformed_Army
 		x = 0
 		y = 3
-		mutually_exclusive = {
-			focus = ROM_German_Heir_To_Romania
-			focus = ROM_Queen_Of_Romania
-		}
+		# commented out because the other focuses are and the game complains about them not existing
+		#mutually_exclusive = {
+		#	focus = ROM_German_Heir_To_Romania
+		#	focus = ROM_Queen_Of_Romania
+		#}
 		available = {
 			has_idea = ROM_Disputed_Neutrality
 		}
-		prerequisite = {
-			focus = ROM_The_Many_Kings
-		}
+		# commented out for the same reason as the mutex clause above
+		#prerequisite = {
+		#	focus = ROM_The_Many_Kings
+		#}
 		completion_reward = {
 			custom_effect_tooltip = ROM_Ferdinand_Info
 		}

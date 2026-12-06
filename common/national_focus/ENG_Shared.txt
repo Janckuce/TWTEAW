@@ -6,7 +6,7 @@
 		icon = GFX_goal_generic_more_territorial_claims
 		cost = 5
 		available = {
-			threat = 0.1
+			threat > 0.09 # = 0.1 doesn't work, there's only < and >
 		}
 		x = 0
 		y = 0
@@ -999,7 +999,7 @@
 		}
 	}
 	# shared_focus = {
-		available_if_capitulated = yes
+	#	available_if_capitulated = yes
 	# 	id = ENG_naval_blockade
 	# 	icon = GFX_focus_ARG_study_the_battle_of_the_river_plate
 	# 	relative_position_id = ENG_War_With_Germany

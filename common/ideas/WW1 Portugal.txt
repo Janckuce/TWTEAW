@@ -343,7 +343,8 @@ ideas = {
 		POR_Hunters3 = {
 			picture = por_empire
 			modifier = {
-				cavalry_speed_factor = 0.1
+				# the new way to do cav speed
+				modifier_army_sub_unit_cavalry_speed_factor = 0.1
 				cavalry_attack_factor = 0.1
 				cavalry_defence_factor = 0.1
 				weekly_manpower = 800

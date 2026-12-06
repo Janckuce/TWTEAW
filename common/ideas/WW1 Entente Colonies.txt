@@ -98,14 +98,19 @@ ideas = {
 			picture = chi_army_corruption
 
 			modifier =  {
-				power_generation_factor = 0.08
+				local_resources_coal_factor = 0.08
+				# don't know where power_generation_factor came from, this is what vanilla NZ does, listed as "coal gain efficiency" in the GUI
+				# more coal gain = more power made, close enough
+				#power_generation_factor = 0.08
 			}
 		}
 		commonwealth_import_labor2 = {
 			picture = chi_army_corruption
 
 			modifier =  {
-				power_generation_factor = 0.16
+				local_resources_coal_factor = 0.16
+				# see above
+				#power_generation_factor = 0.16
 			}
 		}
 
