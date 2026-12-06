@@ -1,49 +1,8 @@
 technologies = {
     #WW1 Tanks
-	# ww1_tank_engine_1 = {
-	# 	start_year = 1910
-		
-	# 	path = {
-	# 		leads_to_tech = ww1_tank_armor_1
-	# 		research_cost_coeff = 1
-	# 	}
-		
-	# 	research_cost = 1.5
-
-	# 	folder = {
-	# 		name = armour_folder
-	# 		position = { x = 11 y = 2 }
-	# 	}
-
-	# 	categories = {
-	# 		armor
-	# 		mio_cat_tech_all_armor_and_modules
-	# 		cat_light_armor
-	# 		mio_cat_tech_light_armor_and_modules
-	# 	}
-		
-	# 	ai_will_do = {
-	# 		factor = 2
-			
-	# 		modifier = {
-	# 			factor = 2
-	# 			is_major = yes
-	# 		}
-			
-	# 		modifier = { #Tank Germany
-	# 			factor = 2
-	# 			tag = GER
-	# 		}
-			
-	# 		modifier = { #Tank France
-	# 			factor = 2
-	# 			tag = FRA
-	# 		}
-	# 	}
-	# }
 	
 	ww1_tank_engine_1 = {
-		start_year = 1913
+		start_year = 1914
 
 		allow = { date > 1914.01.01 }
 
@@ -64,7 +23,7 @@ technologies = {
 
 		folder = {
 			name = armour_folder
-			position = { x = 11 y = 6 }
+			position = { x = 3 y = 2 }
 		}
 
 		categories = {
@@ -126,37 +85,7 @@ technologies = {
 	# 	}
 	# }
 	
-	# ww1_light_tank_turret = {
-	# 	start_year = 1914
-		
-	# 	path = {
-	# 		leads_to_tech = ww1_light_tank_prototype
-	# 		research_cost_coeff = 1
-	# 	}
 
-	# 	research_cost = 1.5
-
-	# 	folder = {
-	# 		name = armour_folder
-	# 		position = { x = 7 y = 8 }
-	# 	}
-
-	# 	categories = {
-	# 		armor
-	# 		mio_cat_tech_all_armor_and_modules
-	# 		cat_light_armor
-	# 		mio_cat_tech_light_armor_and_modules
-	# 	}
-		
-	# 	ai_will_do = {
-	# 		factor = 2
-			
-	# 		modifier = {
-	# 			factor = 2
-	# 			is_major = yes
-	# 		}
-	# 	}
-	# }
 	
 	# ww1_light_tank_prototype = {
 	# 	start_year = 1913
@@ -191,99 +120,25 @@ technologies = {
 	# }
 	
 	ww1_light_tank_1 = {
-		start_year = 1914
+		start_year = 1915
 		
 		enable_equipments = {
 			ww1_light_tank_equipment_1
 		}
 		
 		path = {
-			leads_to_tech = ww1_light_tank_2
-			research_cost_coeff = 1
-		}
-
-		research_cost = 2
-
-		folder = {
-			name = armour_folder
-			position = { x = 7 y = 8 }
-		}
-
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_light_armor
-			mio_cat_tech_light_armor_and_modules
-		}
-		
-		ai_will_do = {
-			factor = 2
-			
-			modifier = {
-				factor = 2
-				is_major = yes
-			}
-		}
-	}
-	
-	ww1_light_tank_2 = {
-		start_year = 1915
-		
-		enable_equipments = {
-			ww1_light_tank_equipment_2
-		}
-
-		path = {
-			leads_to_tech = ww1_medium_tank_1
-			research_cost_coeff = 2
-		}
-
-		research_cost = 2
-
-		on_research_complete = {          
-			add_tech_bonus = {
-				name = "Light into Medium Tank Bonus"
-				bonus = 3
-				uses = 1
-				technology = ww1_medium_tank_1
-			}
-		}
-
-		folder = {
-			name = armour_folder
-			position = { x = 7 y = 10 }
-		}
-
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_light_armor
-			mio_cat_tech_light_armor_and_modules
-		}
-		
-		ai_will_do = {
-			factor = 2
-			
-			modifier = {
-				factor = 2
-				is_major = yes
-			}
-		}
-	}
-	
-	ww1_medium_tank_frame = {
-		start_year = 1914
-		
-		path = {
 			leads_to_tech = ww1_medium_tank_1
 			research_cost_coeff = 1
 		}
-
+		path = {
+			leads_to_tech = ww1_light_tank_turret
+			research_cost_coeff = 1
+		}
 		research_cost = 2
 
 		folder = {
 			name = armour_folder
-			position = { x = 11 y = 8 }
+			position = { x = 7 y = 4 }
 		}
 
 		categories = {
@@ -300,28 +155,92 @@ technologies = {
 				factor = 2
 				is_major = yes
 			}
+		}
+	}
+
+	ww1_light_tank_turret = {
+		start_year = 1916
+
+		research_cost = 1.5
+
+		folder = {
+			name = armour_folder
+			position = { x = 7 y = 6 }
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+		category_tanks = {
+			soft_attack = 0.15
+		}
+		ai_will_do = {
+			factor = 2
 			
-			modifier = { #Tank Germany
+			modifier = {
 				factor = 2
-				tag = GER
-			}
-			
-			modifier = { #Tank France
-				factor = 2
-				tag = FRA
+				is_major = yes
 			}
 		}
 	}
 	
-	# ww1_medium_tank_turret = {
+	# ww1_light_tank_2 = {
+	# 	start_year = 1915
+		
+	# 	enable_equipments = {
+	# 		ww1_light_tank_equipment_2
+	# 	}
+
+	# 	path = {
+	# 		leads_to_tech = ww1_medium_tank_1
+	# 		research_cost_coeff = 2
+	# 	}
+
+	# 	research_cost = 2
+
+	# 	on_research_complete = {          
+	# 		add_tech_bonus = {
+	# 			name = "Light into Medium Tank Bonus"
+	# 			bonus = 3
+	# 			uses = 1
+	# 			technology = ww1_medium_tank_1
+	# 		}
+	# 	}
+
+	# 	folder = {
+	# 		name = armour_folder
+	# 		position = { x = 7 y = 10 }
+	# 	}
+
+	# 	categories = {
+	# 		armor
+	# 		mio_cat_tech_all_armor_and_modules
+	# 		cat_light_armor
+	# 		mio_cat_tech_light_armor_and_modules
+	# 	}
+		
+	# 	ai_will_do = {
+	# 		factor = 2
+			
+	# 		modifier = {
+	# 			factor = 2
+	# 			is_major = yes
+	# 		}
+	# 	}
+	# }
+	
+	# ww1_medium_tank_frame = {
 	# 	start_year = 1914
 		
 	# 	path = {
-	# 		leads_to_tech = ww1_medium_tank_prototype
+	# 		leads_to_tech = ww1_medium_tank_1
 	# 		research_cost_coeff = 1
 	# 	}
 
-	# 	research_cost = 1.5
+	# 	research_cost = 2
 
 	# 	folder = {
 	# 		name = armour_folder
@@ -354,6 +273,8 @@ technologies = {
 	# 		}
 	# 	}
 	# }
+	
+
 	
 	# ww1_medium_tank_prototype = {
 	# 	start_year = 1914
@@ -398,10 +319,14 @@ technologies = {
 	# }
 	
 	ww1_medium_tank_1 = {
-		start_year = 1915
+		start_year = 1916
 		
 		path = {
-			leads_to_tech = ww1_medium_tank_2
+			leads_to_tech = ww1_heavy_tank_1
+			research_cost_coeff = 1
+		}
+		path = {
+			leads_to_tech = ww1_medium_tank_turret
 			research_cost_coeff = 1
 		}
 		
@@ -413,7 +338,7 @@ technologies = {
 
 		folder = {
 			name = armour_folder
-			position = { x = 11 y = 10 }
+			position = { x = 11 y = 6 }
 		}
 
 		categories = {
@@ -422,7 +347,7 @@ technologies = {
 			cat_light_armor
 			mio_cat_tech_light_armor_and_modules
 		}
-		
+
 		ai_will_do = {
 			factor = 2
 			
@@ -442,46 +367,32 @@ technologies = {
 			}
 		}
 	}
-	
-	ww1_medium_tank_2 = {
-		start_year = 1916
+
+	ww1_medium_tank_turret = {
+		start_year = 1917
 		
-		enable_equipments = {
-			ww1_medium_tank_equipment_2
-		}
-
-		path = {
-			leads_to_tech = ww1_heavy_tank_1
-			research_cost_coeff = 2
-		}
-
-		research_cost = 2
-
-		on_research_complete = {          
-			add_tech_bonus = {
-				name = "Medium into Heavy Tank Bonus"
-				bonus = 3
-				uses = 1
-				technology = ww1_heavy_tank_1
-			}
-		}
-
-		folder = {
-			name = armour_folder
-			position = { x = 11 y = 12 }
-		}
-
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_light_armor
-			mio_cat_tech_light_armor_and_modules
-		}
-		# enable_subunits = {
-		# 	light_armor
-		# 	medium_armor
-		# 	heavy_armor
+		# path = {
+		# 	leads_to_tech = ww1_medium_tank_prototype
+		# 	research_cost_coeff = 1
 		# }
+
+		research_cost = 1.5
+
+		folder = {
+			name = armour_folder
+			position = { x = 11 y = 8 }
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+		category_tanks = {
+			soft_attack = 0.05
+			hard_attack = 0.20
+		}
 		ai_will_do = {
 			factor = 2
 			
@@ -502,69 +413,98 @@ technologies = {
 		}
 	}
 	
-	ww1_heavy_tank_frame = {
-		start_year = 1914
+	# ww1_medium_tank_2 = {
+	# 	start_year = 1916
 		
-		path = {
-			leads_to_tech = ww1_heavy_tank_turret
-			research_cost_coeff = 1
-		}
+	# 	enable_equipments = {
+	# 		ww1_medium_tank_equipment_2
+	# 	}
 
-		research_cost = 2
+	# 	path = {
+	# 		leads_to_tech = ww1_heavy_tank_1
+	# 		research_cost_coeff = 2
+	# 	}
 
-		folder = {
-			name = armour_folder
-			position = { x = 15 y = 8 }
-		}
+	# 	research_cost = 2
 
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_light_armor
-			mio_cat_tech_light_armor_and_modules
-		}
-		
-		ai_will_do = {
-			factor = 2
+	# 	on_research_complete = {          
+	# 		add_tech_bonus = {
+	# 			name = "Medium into Heavy Tank Bonus"
+	# 			bonus = 3
+	# 			uses = 1
+	# 			technology = ww1_heavy_tank_1
+	# 		}
+	# 	}
+
+	# 	folder = {
+	# 		name = armour_folder
+	# 		position = { x = 11 y = 12 }
+	# 	}
+
+	# 	categories = {
+	# 		armor
+	# 		mio_cat_tech_all_armor_and_modules
+	# 		cat_light_armor
+	# 		mio_cat_tech_light_armor_and_modules
+	# 	}
+	# 	# enable_subunits = {
+	# 	# 	light_armor
+	# 	# 	medium_armor
+	# 	# 	heavy_armor
+	# 	# }
+	# 	ai_will_do = {
+	# 		factor = 2
 			
-			modifier = {
-				factor = 2
-				is_major = yes
-			}
-		}
-	}
+	# 		modifier = {
+	# 			factor = 2
+	# 			is_major = yes
+	# 		}
+			
+	# 		modifier = { #Tank Germany
+	# 			factor = 2
+	# 			tag = GER
+	# 		}
+			
+	# 		modifier = { #Tank France
+	# 			factor = 2
+	# 			tag = FRA
+	# 		}
+	# 	}
+	# }
 	
-	ww1_heavy_tank_turret = {
-		start_year = 1915
+	# ww1_heavy_tank_frame = {
+	# 	start_year = 1914
 		
-		path = {
-			leads_to_tech = ww1_heavy_tank_1
-			research_cost_coeff = 1
-		}
+	# 	path = {
+	# 		leads_to_tech = ww1_heavy_tank_turret
+	# 		research_cost_coeff = 1
+	# 	}
 
-		research_cost = 2
+	# 	research_cost = 2
 
-		folder = {
-			name = armour_folder
-			position = { x = 15 y = 10 }
-		}
+	# 	folder = {
+	# 		name = armour_folder
+	# 		position = { x = 15 y = 8 }
+	# 	}
 
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_light_armor
-			mio_cat_tech_light_armor_and_modules
-		}
+	# 	categories = {
+	# 		armor
+	# 		mio_cat_tech_all_armor_and_modules
+	# 		cat_light_armor
+	# 		mio_cat_tech_light_armor_and_modules
+	# 	}
 		
-		ai_will_do = {
-			factor = 2
+	# 	ai_will_do = {
+	# 		factor = 2
 			
-			modifier = {
-				factor = 2
-				is_major = yes
-			}
-		}
-	}
+	# 		modifier = {
+	# 			factor = 2
+	# 			is_major = yes
+	# 		}
+	# 	}
+	# }
+	
+
 	
 	# ww1_heavy_tank_prototype = {
 	# 	start_year = 1915
@@ -599,8 +539,12 @@ technologies = {
 	# }
 	
 	ww1_heavy_tank_1 = {
-		start_year = 1916
+		start_year = 1917
 		
+		path = {
+			leads_to_tech = ww1_heavy_tank_turret
+			research_cost_coeff = 1
+		}
 		path = {
 			leads_to_tech = ww1_heavy_tank_2
 			research_cost_coeff = 1
@@ -614,7 +558,7 @@ technologies = {
 
 		folder = {
 			name = armour_folder
-			position = { x = 15 y = 12 }
+			position = { x = 16 y = 8 }
 		}
 
 		categories = {
@@ -634,18 +578,19 @@ technologies = {
 		}
 	}
 	
-	ww1_heavy_tank_2 = {
-		start_year = 1917
+	ww1_heavy_tank_turret = {
+		start_year = 1918
 		
-		enable_equipments = {
-			ww1_heavy_tank_equipment_2
-		}
+		# path = {
+		# 	leads_to_tech = ww1_heavy_tank_1
+		# 	research_cost_coeff = 1
+		# }
 
 		research_cost = 2
 
 		folder = {
 			name = armour_folder
-			position = { x = 15 y = 14 }
+			position = { x = 14 y = 10 }
 		}
 
 		categories = {
@@ -654,7 +599,45 @@ technologies = {
 			cat_light_armor
 			mio_cat_tech_light_armor_and_modules
 		}
+		category_tanks = {
+			hard_attack = 0.20
+			ap_attack = 0.1
+		}
+		ai_will_do = {
+			factor = 2
+			
+			modifier = {
+				factor = 2
+				is_major = yes
+			}
+		}
+	}
+	ww1_heavy_tank_2 = {
+		start_year = 1918
 		
+
+		research_cost = 2
+
+		folder = {
+			name = armour_folder
+			position = { x = 18 y = 10 }
+		}
+
+		categories = {
+			armor
+			mio_cat_tech_all_armor_and_modules
+			cat_light_armor
+			mio_cat_tech_light_armor_and_modules
+		}
+		category_tanks = {
+			defense = 0.35
+		}
+		heavy_armor = {
+			fort = {
+				attack = 0.20
+			}
+		}
+
 		ai_will_do = {
 			factor = 2
 			
