@@ -200,7 +200,7 @@ equipment_modules = {
 
 	dp_light_battery_1 = {
 		abbreviation = "sae"
-		category = battleship_light_battery
+		category = dp_light_battery
 		gui_category = ship_light_battery
 		sfx = sfx_ui_sd_module_turret
 	
@@ -218,7 +218,7 @@ equipment_modules = {
 		}
 		
 		can_convert_from = {
-			module_category = battleship_light_battery
+			module_category = ship_light_battery
 			convert_cost_ic = 100
 		}
 		critical_parts = { damaged_light_guns }
@@ -226,7 +226,7 @@ equipment_modules = {
 
 	dp_light_battery_2 = {
 		abbreviation = "saf"
-		category = battleship_light_battery
+		category = dp_light_battery
 		gui_category = ship_light_battery
 		sfx = sfx_ui_sd_module_turret
 	
@@ -244,12 +244,12 @@ equipment_modules = {
 		}
 		
 		can_convert_from = {
-			module_category = battleship_light_battery
+			module_category = ship_light_battery
 			convert_cost_ic = 85 #conversion cost from ANY ship_light_battery module
 		}
 		
 		can_convert_from = {
-			module = dp_light_battery_1
+			module = ship_light_battery_1
 			convert_cost_ic = 55 #conversion cost from that specific module
 		}
 		critical_parts = { damaged_light_guns }
@@ -257,7 +257,7 @@ equipment_modules = {
 
 	dp_light_battery_3 = {
 		abbreviation = "sag"
-		category = battleship_light_battery
+		category = dp_light_battery
 		gui_category = ship_light_battery
 		sfx = sfx_ui_sd_module_turret
 	
@@ -275,12 +275,12 @@ equipment_modules = {
 		}
 		
 		can_convert_from = {
-			module_category = battleship_light_battery
+			module_category = ship_light_battery
 			convert_cost_ic = 85
 		}
 		
 		can_convert_from = {
-			module= dp_light_battery_2
+			module= ship_light_battery_2
 			convert_cost_ic = 55
 		}
 		critical_parts = { damaged_light_guns }
@@ -288,7 +288,7 @@ equipment_modules = {
 
 	dp_light_battery_4 = {
 		abbreviation = "sah"
-		category = battleship_light_battery
+		category = dp_light_battery
 		gui_category = ship_light_battery
 		sfx = sfx_ui_sd_module_turret
 	
@@ -306,12 +306,12 @@ equipment_modules = {
 		}
 		
 		can_convert_from = {
-			module_category = battleship_light_battery
+			module_category = ship_light_battery
 			convert_cost_ic = 200
 		}
 			
 		can_convert_from = {
-			module = dp_light_battery_3
+			module = ship_light_battery_3
 			convert_cost_ic = 130
 		}
 		critical_parts = { damaged_light_guns }
