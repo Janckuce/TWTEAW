@@ -1305,3 +1305,15 @@ RUS_Major_City_Forts = {
 	icon = GFX_modifiers_generic_defense
     state_bunker_max_level_terrain_limit = 10
 }
+
+state_supply_for_offensive = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_generic_defense
+
+	remove_trigger = {
+		#date > 1911.1.1
+	}
+	
+	supply_factor = 0.50
+}
