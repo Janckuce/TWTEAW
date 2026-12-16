@@ -1055,67 +1055,67 @@ faction_goal_industrial_expansion = {
 }
 
 
-faction_goal_industrial_research = {
-	name = industrial_research_goal_name
-	description = industrial_research_goal_desc
-	category = medium_term
-	group = FOCUS_FILTER_RESEARCH
-	visible = {
-		any_allied_country = {
-			NOT = { has_tech = ww1_construction3 }
-		}
-	}
-	completed = {
-		ROOT = {
-			has_tech = ww1_construction3
-		}
-		all_allied_country = {
-			has_tech = ww1_construction3
-		}
+# faction_goal_industrial_research = {
+# 	name = industrial_research_goal_name
+# 	description = industrial_research_goal_desc
+# 	category = medium_term
+# 	group = FOCUS_FILTER_RESEARCH
+# 	visible = {
+# 		any_allied_country = {
+# 			NOT = { has_tech = ww1_construction3 }
+# 		}
+# 	}
+# 	completed = {
+# 		ROOT = {
+# 			has_tech = ww1_construction3
+# 		}
+# 		all_allied_country = {
+# 			has_tech = ww1_construction3
+# 		}
 
-		collection_size = {
-				input = {
-					input = game:scope
-					operators =  { 
-						faction_members 
-					}
-				}
-				value > 4
-			}
-	}
-	complete_effect = {
-		add_faction_power_projection = 200
-		custom_effect_tooltip = generic_skip_one_line_tt
-		every_faction_member = {
-			tooltip = INFLUENCE_ABOVE_30_PERCENT
-			visible_when_empty = yes 
-			limit = {
-				faction_influence_ratio > 0.3
-			}
-			add_faction_initiative = 1
-		}
-	}
-	ai_will_do = {
-		base = 1
-		modifier = {
-			add = 1 # Prio for smaller factions (Easier to get everyone up then )
-			collection_size = {
-				input = {
-					input = game:scope
-					operators =  { 
-						faction_members 
-					}
-				}
-				value < 5
-			}
-		}
-		modifier = {
-			add = 1 # Prioritize during build up, but not too early
-			date > 1938.1.1
-			date < 1941.1.1
-		}
-	}
-}
+# 		collection_size = {
+# 				input = {
+# 					input = game:scope
+# 					operators =  { 
+# 						faction_members 
+# 					}
+# 				}
+# 				value > 4
+# 			}
+# 	}
+# 	complete_effect = {
+# 		add_faction_power_projection = 200
+# 		custom_effect_tooltip = generic_skip_one_line_tt
+# 		every_faction_member = {
+# 			tooltip = INFLUENCE_ABOVE_30_PERCENT
+# 			visible_when_empty = yes 
+# 			limit = {
+# 				faction_influence_ratio > 0.3
+# 			}
+# 			add_faction_initiative = 1
+# 		}
+# 	}
+# 	ai_will_do = {
+# 		base = 1
+# 		modifier = {
+# 			add = 1 # Prio for smaller factions (Easier to get everyone up then )
+# 			collection_size = {
+# 				input = {
+# 					input = game:scope
+# 					operators =  { 
+# 						faction_members 
+# 					}
+# 				}
+# 				value < 5
+# 			}
+# 		}
+# 		modifier = {
+# 			add = 1 # Prioritize during build up, but not too early
+# 			date > 1938.1.1
+# 			date < 1941.1.1
+# 		}
+# 	}
+# }
 
 faction_goal_a_military_base = {
 	name = a_military_base_goal_name
