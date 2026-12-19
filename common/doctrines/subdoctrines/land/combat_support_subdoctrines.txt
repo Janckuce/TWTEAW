@@ -16,18 +16,19 @@ fire_concentration = {
     enable_tactic = tactic_overwhelming_fire
 
 	artillery_brigade = {
-		combat_width = -0.3
+        default_morale = 0.02
 	}
 
 	rewards = {
         standing_barrage = {
             category_line_artillery = {
-                max_organisation = 5
+                max_organisation = 2
             }
         }
         predicted_fire = {
-            artillery_brigade = {
-                combat_width = -0.3
+            category_line_artillery = {
+                breakthrough = 0.05
+                soft_attack = 0.05
             }
         }
         artillery_groups = {
@@ -37,12 +38,12 @@ fire_concentration = {
         }
         weakpoint_studies = {
             artillery_brigade = {
-                breakthrough = 0.1
+                breakthrough = 0.15
             }
         }
         dedicated_air_support = {
-            artillery_brigade = {
-                combat_width = -0.4
+            category_line_artillery = {
+                max_organisation = 3
             }
         }
     }
@@ -65,12 +66,13 @@ anti_tank_frontline = {
     # PREVIOUS DOCTRINE LEGACY
     enable_tactic = tactic_overwhelming_fire
     artillery_brigade = {
-        combat_width = -1
-        breakthrough = 0.1
+        breakthrough = 0.25
+        default_morale = 0.02
     }
     category_line_artillery = {
         max_organisation = 5
-        soft_attack = 0.1
+        soft_attack = 0.15
+        breakthrough = 0.05
     }
     # PREVIOUS DOCTRINE LEGACY
 
@@ -78,17 +80,17 @@ anti_tank_frontline = {
         pakfront = {
             category_line_artillery = {
                 default_morale = 0.02
-                max_strength = 1
+                max_strength = 2
             }
         }
         emplacement_rotation = {
             category_line_artillery = {
-                soft_attack = 0.1
+                soft_attack = 0.15
             }
         }
         weakpoint_studies = {
             category_line_artillery = {
-                soft_attack = 0.1
+                max_strength = 2
             }
         }
         offensive_deployments = {
@@ -99,7 +101,7 @@ anti_tank_frontline = {
         assault_anti_tank = {
             artillery_brigade = {
                 fort = {
-                    attack = 0.20
+                    attack = 0.25
                 }
             }
         }
@@ -446,12 +448,13 @@ self_propelled_support = {
     # PREVIOUS DOCTRINE LEGACY
     enable_tactic = tactic_overwhelming_fire
     artillery_brigade = {
-        combat_width = -1
-        breakthrough = 0.1
+        breakthrough = 0.25
+        default_morale = 0.02
     }
     category_line_artillery = {
         max_organisation = 5
-        soft_attack = 0.1
+        soft_attack = 0.15
+        breakthrough = 0.05
     }
     # PREVIOUS DOCTRINE LEGACY
 
@@ -514,18 +517,19 @@ siege_artillery = {
     }
 
     heavy_artillery_brigade = {
-        combat_width = -0.2
+        max_organisation = 5
     }
 
     # PREVIOUS DOCTRINE LEGACY
     enable_tactic = tactic_overwhelming_fire
     artillery_brigade = {
-        combat_width = -1
-        breakthrough = 0.1
+        breakthrough = 0.25
+        default_morale = 0.02
     }
     category_line_artillery = {
         max_organisation = 5
-        soft_attack = 0.1
+        soft_attack = 0.15
+        breakthrough = 0.05
     }
     # PREVIOUS DOCTRINE LEGACY
 
@@ -542,12 +546,11 @@ siege_artillery = {
         improved_transport_preparation = {
             heavy_artillery_brigade = {
                 default_morale = 0.1
-                combat_width = -0.3
             }
         }
         precomputed_firing_data = {
             heavy_artillery_brigade = {
-                max_organisation = 10
+                max_organisation = 5
                 breakthrough = 0.1
             }
         }
@@ -562,7 +565,6 @@ siege_artillery = {
         }
         mobile_artillery_command = {
 			heavy_artillery_brigade = {
-                combat_width = -0.3
                 maximum_speed = 0.33
             }
         }
