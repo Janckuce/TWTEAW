@@ -117,6 +117,7 @@ ideas = {
 			}
 		}
 		RAJ_Army_Britain = {
+			picture = hol_caved_to_the_british
 			modifier = {
 				modifier_army_sub_unit_irregular_infantry_attack_factor = 0.1
 				modifier_army_sub_unit_irregular_infantry_defence_factor = 0.1
@@ -126,7 +127,8 @@ ideas = {
 				cic_to_target_factor = 0.1
 			}
 		}
-		RAJ_Army_India = {
+		RAJ_Army_India = { 
+			picture = RAJ_indian_military_tradition
 			modifier = {
 				supply_consumption_factor = -0.1
 				army_speed_factor = 0.1
@@ -177,7 +179,7 @@ ideas = {
 				production_speed_infrastructure_factor = 0.1
 			}
 				modifier = {
-			political_power_factor = -0.75
+			political_power_factor = -0.25
 			political_advisor_cost_factor = 0.65
 			}
 		}
@@ -185,7 +187,7 @@ ideas = {
 			picture = eng_guided_by_britain
 			modifier = {
 			production_speed_infrastructure_factor = 0.1
-			political_power_factor = -0.5
+			political_power_factor = 0.25
 			political_advisor_cost_factor = 0.45
 			}
 			targeted_modifier = {
