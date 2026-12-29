@@ -1,40 +1,9 @@
 doctrine_decisions = {
 
-	field_engineering_doctrine = {
-		icon = GFX_decision_generic_research
-		fire_only_once = no
 
-		allowed = {
-			always = yes
-		}
-		available = {
-			date > 1914.9.15
-		}
-		visible	= {
-			date < 1914.9.15
-		}
-		complete_effect = {
-			set_sub_doctrine = field_engineering
-		}
-	}
-	field_engineering_doctrine_activation = {
-		icon = GFX_decision_generic_research
-		fire_only_once = no
-		activation = {
-			date > 1914.9.15
-		}
-		days_mission_timeout = 1
-		selectable_mission = no
-		allowed = {
-			always = yes
-		}
-		timeout_effect = {
-			set_sub_doctrine = field_engineering
-		}
-	}
 
 	frontline_artillery_doctrine = {
-		icon = GFX_decision_generic_research
+		icon = GFX_decision_ger_military_buildup
 		fire_only_once = no
 
 		allowed = {
@@ -50,18 +19,72 @@ doctrine_decisions = {
 			set_country_flag = frontline_artillery
 		}
 	}
-	2nd_doctrine_activation = {
-		icon = GFX_decision_generic_research
+	self_propelled_support_doctrine = {
+		icon = GFX_decision_generic_train
 		fire_only_once = no
-		activation = {
-			date > 1910.9.15
-		}
-		days_mission_timeout = 1
-		selectable_mission = no
+
 		allowed = {
 			always = yes
 		}
-		timeout_effect = {
+		available = {
+			NOT = {
+				has_completed_focus = MON_RUS_first_focus
+			}
+		}
+		complete_effect = {
+			clr_country_flag = frontline_artillery
+			clr_country_flag = siege_artillery
+			clr_country_flag = infiltration_tactics
+			set_country_flag = self_propelled_support
+		}
+	}
+	siege_artillery_doctrine = {
+		icon = GFX_decision_generic_ignite_civil_war
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			clr_country_flag = frontline_artillery
+			clr_country_flag = self_propelled_support
+			clr_country_flag = infiltration_tactics
+			set_country_flag = siege_artillery
+		}
+	}
+	infiltration_tactics_doctrine = {
+		icon = GFX_decision_generic_reorganize_irregulars
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			clr_country_flag = frontline_artillery
+			clr_country_flag = self_propelled_support
+			clr_country_flag = siege_artillery
+			set_country_flag = infiltration_tactics
+		}
+	}
+
+	2nd_doctrine_activation = {
+		icon = GFX_decision_generic_research
+		fire_only_once = yes
+		activation = {
+			has_variable = infantry_milestone_var
+		}
+		days_mission_timeout = 1
+		selectable_mission = no
+		available = {
+			always = yes
+		}
+		complete_effect = {
 			if = {
 				limit = {
 					has_country_flag = frontline_artillery
@@ -86,8 +109,113 @@ doctrine_decisions = {
 				}
 				set_sub_doctrine = infiltration_tactics
 			}
-			else = {
-				add_stability = 0.05
+		}
+	}
+
+	field_engineering_doctrine = {
+		icon = GFX_decision_generic_construction
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			date > 1914.9.15
+		}
+		visible	= {
+			date < 1914.9.15
+		}
+		complete_effect = {
+			set_sub_doctrine = field_engineering
+		}
+	}
+	field_engineering_doctrine_activation = {
+		icon = GFX_decision_generic_construction
+		fire_only_once = no
+		activation = {
+			date > 1914.9.15
+		}
+		days_mission_timeout = 1
+		selectable_mission = no
+		allowed = {
+			always = yes
+		}
+		complete_effect = {
+			set_sub_doctrine = field_engineering
+		}
+	}
+
+	# doctrine_decision_spacer = {
+	# 	icon = GFX_decision_generic_research
+	# 	fire_only_once = yes
+
+	# 	allowed = {
+	# 		always = yes
+	# 	}
+	# 	available = {
+	# 		always = no
+	# 	}
+	# 	visible	= {
+	# 		always = yes
+	# 	}
+	# 	complete_effect = {
+	# 		# set_sub_doctrine = field_engineering
+	# 	}
+	# }
+
+	last_defense_doctrine = {
+		icon = GFX_decision_generic_fortification
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			clr_country_flag = final_offensive
+			set_country_flag = last_defense
+		}
+	}
+	final_offensive_doctrine = {
+		icon = GFX_decision_generic_civil_support
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			clr_country_flag = last_defense
+			set_country_flag = final_offensive
+		}
+	}
+	3nd_doctrine_activation = {
+		icon = GFX_decision_generic_research
+		fire_only_once = yes
+		activation = {
+			has_variable = support_milestone_var
+		}
+		days_mission_timeout = 1
+		selectable_mission = no
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			if = {
+				limit = {
+					has_country_flag = last_defense
+				}
+				set_sub_doctrine = last_stand
+			}
+			else_if = {
+				limit = {
+					has_country_flag = final_offensive
+				}
+				set_sub_doctrine = guerilla_war
 			}
 		}
 	}
