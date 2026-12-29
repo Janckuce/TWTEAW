@@ -28,7 +28,12 @@ doctrine_decisions = {
 		}
 		available = {
 			NOT = {
-				has_completed_focus = MON_RUS_first_focus
+				AND = {
+					tag = RUS
+					NOT = {
+						has_completed_focus = RUS_focus_SR_State_of_the_Military
+					}
+				}
 			}
 		}
 		complete_effect = {
