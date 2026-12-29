@@ -1894,25 +1894,25 @@ ORO_spectator_state = {
 			}
 		}
 	}
-	fortifications_doctrine = {
-		allowed = {
-			original_tag = ORO
-		}
-		visible = {
-			always = yes
-		}
+	# fortifications_doctrine = {
+	# 	allowed = {
+	# 		original_tag = ORO
+	# 	}
+	# 	visible = {
+	# 		always = yes
+	# 	}
 
-		available = {
-			date > 1914.9.15
-		}
-		ai_will_do = {
-			factor = 10000
-		}
-		complete_effect = {
-			news_event = ww1_fortification.1
-		}
-		fire_only_once = yes
-	}
+	# 	available = {
+	# 		date > 1914.9.15
+	# 	}
+	# 	ai_will_do = {
+	# 		factor = 10000
+	# 	}
+	# 	complete_effect = {
+	# 		news_event = ww1_fortification.1
+	# 	}
+	# 	fire_only_once = yes
+	# }
 }
 
 ORO_portugal_mess = {

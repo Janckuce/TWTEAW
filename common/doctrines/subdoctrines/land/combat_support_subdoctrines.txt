@@ -8,9 +8,8 @@ fire_concentration = {
     xp_type = army
 
     available = {
-        always = yes
+        has_variable = infantry_milestone_var
     }
-
 
     # EFFECTS
     enable_tactic = tactic_overwhelming_fire
@@ -59,7 +58,7 @@ anti_tank_frontline = {
     xp_type = army
 
     available = {
-        has_variable = support_milestone_var
+        has_variable = infantry_milestone_var
     }
 
 
@@ -432,7 +431,7 @@ self_propelled_support = {
     xp_type = army
 
     available = {
-        has_variable = support_milestone_var
+        has_variable = infantry_milestone_var
         NOT = {
             has_completed_focus = MON_RUS_first_focus
         }
@@ -513,7 +512,7 @@ siege_artillery = {
     xp_type = army
 
     available = {
-        has_variable = support_milestone_var
+        has_variable = infantry_milestone_var
     }
 
     heavy_artillery_brigade = {

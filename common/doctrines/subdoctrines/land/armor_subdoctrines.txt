@@ -1,50 +1,4 @@
-field_engineering = {
-    track = armor
-    name = SUBDOCTRINE_FIELD_ENGINEERING
-    description = SUBDOCTRINE_FIELD_ENGINEERING_DESC
-    icon = GFX_doctrine_field_engineering_medium
 
-    xp_type = army
-
-    available = {
-        date > 1914.9.15
-    }
-
-    # bunker_max_level_terrain_limit = 1
-
-	
-    rewards = {
-        rapid_fire_lane_clearance = {
-            bunker_max_level_terrain_limit = 1
-			state_production_speed_supply_node_factor = 0.20
-			state_production_speed_rail_way_factor = 0.20
-        }
-        sapper_fieldcraft = {
-            bunker_max_level_terrain_limit = 1
-			state_production_speed_supply_node_factor = 0.20
-			state_production_speed_rail_way_factor = 0.20
-        }
-        engineerdug_gun_emplacements = {
-            bunker_max_level_terrain_limit = 1
-			state_production_speed_supply_node_factor = 0.20
-			state_production_speed_rail_way_factor = 0.20
-        }
-        smoke_projector_training = {
-            bunker_max_level_terrain_limit = 1
-			state_production_speed_supply_node_factor = 0.20
-			state_production_speed_rail_way_factor = 0.20
-        }
-        charge_and_flame = {
-            bunker_max_level_terrain_limit = 1
-			state_production_speed_supply_node_factor = 0.20
-			state_production_speed_rail_way_factor = 0.20
-            # enable_building = {
-            #     building = air_base
-            #     level = 3
-            # }
-        }
-    }
-}
 
 last_stand = {
     track = armor
@@ -56,17 +10,17 @@ last_stand = {
     xp_type = army
 
     available = {
-        has_variable = armor_milestone_var
+        has_variable = support_milestone_var
     }
     # EFFECTS
     conscription = 0.02
-    army_strength_factor = 0.15
+    # army_strength_factor = 0.15
 
 
     # PREVIOUS DOCTRINE LEGACY
-    bunker_max_level_terrain_limit = 5 
-    state_production_speed_supply_node_factor = 1
-    state_production_speed_rail_way_factor = 1
+    # bunker_max_level_terrain_limit = 5 
+    # state_production_speed_supply_node_factor = 1
+    # state_production_speed_rail_way_factor = 1
     
     rewards = {
         werwolf_groups = {
@@ -104,14 +58,14 @@ guerilla_war = {
     xp_type = army
 
     available = {
-        has_variable = armor_milestone_var
+        has_variable = support_milestone_var
     }
 
     army_org_regain = 0.50
     # PREVIOUS DOCTRINE LEGACY
-    bunker_max_level_terrain_limit = 5 
-    state_production_speed_supply_node_factor = 1
-    state_production_speed_rail_way_factor = 1
+    # bunker_max_level_terrain_limit = 5 
+    # state_production_speed_supply_node_factor = 1
+    # state_production_speed_rail_way_factor = 1
 
 
     rewards = {

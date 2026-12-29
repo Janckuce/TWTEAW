@@ -1,0 +1,66 @@
+add_namespace = ww1_doctrines
+add_namespace = ww1_fortification
+
+#France annexes Morocco, do we take the north?
+country_event = {
+	id = ww1_doctrines.1
+	title = ww1_doctrines.1.t
+	desc = ww1_doctrines.1_desc
+	picture = GFX_news_event_001
+	
+	major = no
+
+	# is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_completed_track = infantry
+	}
+
+	option = {
+		name = ww1_fortification.1.a
+		set_sub_doctrine = fire_concentration
+	}
+}
+
+country_event = {
+	id = ww1_doctrines.2
+	title = ww1_doctrines.2.t
+	desc = ww1_doctrines.2_desc
+	picture = GFX_news_event_001
+	
+	major = no
+
+	# is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_completed_track = combat_support
+	}
+
+	option = {
+		name = ww1_fortification.1.a
+		set_sub_doctrine = defensive_postures
+	}
+}
+
+country_event = {
+	id = ww1_fortification.1
+	title = ww1_fortification.1.t
+	desc = ww1_fortification.1_desc
+	picture = GFX_news_event_001
+	
+	major = no
+
+	# is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		date > 1914.9.15
+	}
+
+	option = {
+		name = ww1_fortification.1.a
+		set_sub_doctrine = field_engineering
+	}
+}

@@ -76,7 +76,6 @@ great_war_infantry = {
     # EFFECTS
 
     army_infantry_defence_factor = 0.10
-    cavalry_attack_factor = 0.06
 
 
     rewards = {
@@ -84,7 +83,6 @@ great_war_infantry = {
             category_army = {
                 defense = 0.10
             }
-            land_reinforce_rate = 0.02
         }
         sapping_operations = {
             land_night_attack = 0.1
@@ -99,7 +97,7 @@ great_war_infantry = {
             dig_in_speed_factor = 0.5
         }
         redoubt_networks = {
-            max_dig_in = 3
+            land_reinforce_rate = 0.03
         }
 
     }
@@ -115,7 +113,7 @@ large_unit_tactics = {
     xp_type = army
 
     available = {
-        has_variable = infantry_milestone_var
+        # has_variable = infantry_milestone_var
     }
 
     # EFFECTS
@@ -125,18 +123,18 @@ large_unit_tactics = {
     }
 
     # PREVIOUS DOCTRINE LEGACY
-    army_infantry_defence_factor = 0.10
-    category_all_infantry = {
-        defense = 0.10
-    }
-    land_reinforce_rate = 0.02
-    land_night_attack = 0.10
-    planning_speed = 0.3
-    category_army = {
-        soft_attack = 0.05
-    }
-    max_dig_in = 3
-    dig_in_speed_factor = 0.5
+    # army_infantry_defence_factor = 0.10
+    # category_all_infantry = {
+    #     defense = 0.10
+    # }
+    # land_reinforce_rate = 0.02
+    # land_night_attack = 0.10
+    # planning_speed = 0.3
+    # category_army = {
+    #     soft_attack = 0.05
+    # }
+    # max_dig_in = 3
+    # dig_in_speed_factor = 0.5
     # PREVIOUS DOCTRINE LEGACY
    
     #OTHER BASE REWARDS
@@ -191,7 +189,7 @@ assault_infantry = {
 
     available = {
         # always = yes
-        has_variable = infantry_milestone_var
+        # has_variable = infantry_milestone_var
     }
 
     # EFFECTS
@@ -200,25 +198,25 @@ assault_infantry = {
 
 
     # PREVIOUS DOCTRINE LEGACY
-    army_infantry_defence_factor = 0.10
-    category_all_infantry = {
-        defense = 0.10
-    }
-    land_reinforce_rate = 0.02
-    land_night_attack = 0.10
-    planning_speed = 0.3
-    category_army = {
-        soft_attack = 0.05
-    }
-    max_dig_in = 3
-    dig_in_speed_factor = 0.5
+    # army_infantry_defence_factor = 0.10
+    # category_all_infantry = {
+    #     defense = 0.10
+    # }
+    # land_reinforce_rate = 0.02
+    # land_night_attack = 0.10
+    # planning_speed = 0.3
+    # category_army = {
+    #     soft_attack = 0.05
+    # }
+    # max_dig_in = 3
+    # dig_in_speed_factor = 0.5
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
         low_echelon_fire_support = {
-            category_support_artillery = {
-                soft_attack = 0.35
-            }
+            # category_support_artillery = {
+            #     soft_attack = 0.35
+            # }
             breakthrough_factor = 0.10
         }
         organic_battalion_fire_support = {
@@ -227,14 +225,13 @@ assault_infantry = {
             }
         }
         integrated_support_batteries = {
-            category_support_artillery = {
-                breakthrough = 0.50
+            category_all_infantry = {   
+                max_strength = 3
             }
         }
         breakthrough_fireteams = {
             category_all_infantry = {   
                 breakthrough = 0.15
-                max_strength = 3
             }
         }
         assault_detachments = {
@@ -253,16 +250,16 @@ mounted_infantry = {
     xp_type = army
 
 
-    mastery = {
-        categories = {
-            category_cavalry
-            category_all_infantry
-        }
-    }
+    # mastery = {
+    #     categories = {
+    #         category_cavalry
+    #         category_all_infantry
+    #     }
+    # }
     
     available = {
         # always = yes
-        has_variable = infantry_milestone_var
+        # has_variable = infantry_milestone_var
     }
     
     # visible = {
@@ -277,18 +274,18 @@ mounted_infantry = {
 
 
     # PREVIOUS DOCTRINE LEGACY
-    army_infantry_defence_factor = 0.10
-    category_all_infantry = {
-        defense = 0.10
-    }
-    land_reinforce_rate = 0.02
-    land_night_attack = 0.10
-    planning_speed = 0.3
-    category_army = {
-        soft_attack = 0.05
-    }
-    max_dig_in = 3
-    dig_in_speed_factor = 0.5
+    # army_infantry_defence_factor = 0.10
+    # category_all_infantry = {
+    #     defense = 0.10
+    # }
+    # land_reinforce_rate = 0.02
+    # land_night_attack = 0.10
+    # planning_speed = 0.3
+    # category_army = {
+    #     soft_attack = 0.05
+    # }
+    # max_dig_in = 3
+    # dig_in_speed_factor = 0.5
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
@@ -302,6 +299,7 @@ mounted_infantry = {
             category_recon = {
                 recon = 3
             }
+            cavalry_attack_factor = 0.05
         }
         anti_mechanized_cavalry_groups = {
             category_line_artillery = {
@@ -310,13 +308,14 @@ mounted_infantry = {
         }
         beasts_of_war = {
             category_cavalry = { 
-                max_strength = 2 
+                max_strength = 3 
             }
         }
         limbered_combat_support = {
             category_line_artillery = {
                 maximum_speed = 0.34
             }
+            cavalry_attack_factor = 0.05
         }
     }
 }
@@ -331,7 +330,7 @@ commandos = {
     xp_type = army
 
     available = {
-        has_variable = infantry_milestone_var
+        # has_variable = infantry_milestone_var
     }
     # visible = {
     #     has_dlc = "No Compromise, No Surrender"
@@ -343,18 +342,18 @@ commandos = {
 
 
     # PREVIOUS DOCTRINE LEGACY
-    army_infantry_defence_factor = 0.10
-    category_all_infantry = {
-        defense = 0.10
-    }
-    land_reinforce_rate = 0.02
-    land_night_attack = 0.10
-    planning_speed = 0.3
-    category_army = {
-        soft_attack = 0.05
-    }
-    max_dig_in = 3
-    dig_in_speed_factor = 0.5
+    # army_infantry_defence_factor = 0.10
+    # category_all_infantry = {
+    #     defense = 0.10
+    # }
+    # land_reinforce_rate = 0.02
+    # land_night_attack = 0.10
+    # planning_speed = 0.3
+    # category_army = {
+    #     soft_attack = 0.05
+    # }
+    # max_dig_in = 3
+    # dig_in_speed_factor = 0.5
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
@@ -392,7 +391,7 @@ irregulars = {
     xp_type = army
 
     available = {
-        has_variable = infantry_milestone_var
+        # has_variable = infantry_milestone_var
     }
     # visible = {
     #     has_dlc = "No Compromise, No Surrender"
@@ -404,18 +403,18 @@ irregulars = {
     }
 
     # PREVIOUS DOCTRINE LEGACY
-    army_infantry_defence_factor = 0.10
-    category_all_infantry = {
-        defense = 0.10
-    }
-    land_reinforce_rate = 0.02
-    land_night_attack = 0.10
-    planning_speed = 0.3
-    category_army = {
-        soft_attack = 0.05
-    }
-    max_dig_in = 3
-    dig_in_speed_factor = 0.5
+    # army_infantry_defence_factor = 0.10
+    # category_all_infantry = {
+    #     defense = 0.10
+    # }
+    # land_reinforce_rate = 0.02
+    # land_night_attack = 0.10
+    # planning_speed = 0.3
+    # category_army = {
+    #     soft_attack = 0.05
+    # }
+    # max_dig_in = 3
+    # dig_in_speed_factor = 0.5
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {

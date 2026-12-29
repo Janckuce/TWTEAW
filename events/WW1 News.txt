@@ -1,5 +1,4 @@
 ﻿add_namespace = ww1_news
-add_namespace = ww1_fortification
 
 #Agadir Crisis
 news_event = {
@@ -1027,23 +1026,6 @@ news_event = {
 
 	option = {
 		name = ww1_news.52.a
-	}
-}
-
-#Fortifications Doctrine Unlock
-news_event = {
-	id = ww1_fortification.1
-	title = ww1_fortification.1.t
-	desc = ww1_fortification.1_desc
-	picture = GFX_news_event_001
-	
-	major = yes
-
-	is_triggered_only = yes
-
-	option = {
-		name = ww1_fortification.1.a
-		set_sub_doctrine = field_engineering
 	}
 }
 

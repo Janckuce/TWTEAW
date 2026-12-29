@@ -1,3 +1,51 @@
+field_engineering = {
+    track = operations
+    name = SUBDOCTRINE_FIELD_ENGINEERING
+    description = SUBDOCTRINE_FIELD_ENGINEERING_DESC
+    icon = GFX_doctrine_field_engineering_medium
+
+    xp_type = army
+
+    available = {
+        date > 1914.9.15
+    }
+
+    # bunker_max_level_terrain_limit = 1
+
+	
+    rewards = {
+        rapid_fire_lane_clearance = {
+            bunker_max_level_terrain_limit = 1
+			state_production_speed_supply_node_factor = 0.20
+			state_production_speed_rail_way_factor = 0.20
+        }
+        sapper_fieldcraft = {
+            bunker_max_level_terrain_limit = 1
+			state_production_speed_supply_node_factor = 0.20
+			state_production_speed_rail_way_factor = 0.20
+        }
+        engineerdug_gun_emplacements = {
+            bunker_max_level_terrain_limit = 1
+			state_production_speed_supply_node_factor = 0.20
+			state_production_speed_rail_way_factor = 0.20
+        }
+        smoke_projector_training = {
+            bunker_max_level_terrain_limit = 1
+			state_production_speed_supply_node_factor = 0.20
+			state_production_speed_rail_way_factor = 0.20
+        }
+        charge_and_flame = {
+            bunker_max_level_terrain_limit = 1
+			state_production_speed_supply_node_factor = 0.20
+			state_production_speed_rail_way_factor = 0.20
+            # enable_building = {
+            #     building = air_base
+            #     level = 3
+            # }
+        }
+    }
+}
+
 defensive_postures = {
     track = operations
     name = SUBDOCTRINE_DEFENSIVE_POSTURES
