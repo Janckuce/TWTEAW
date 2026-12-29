@@ -29,8 +29,8 @@ new_mobile_warfare = {
 
     # EFFECTS
 	planning_speed = 0.25
-	army_speed_factor = 0.10
-	
+	army_speed_factor = 0.1
+	army_attack_speed_factor = 0.1
 
     milestones = {
         {
@@ -85,7 +85,7 @@ new_mobile_warfare = {
         }
         {
             #Operations
-	        org_loss_when_moving = -0.33
+	        # org_loss_when_moving = -0.33
 
             effect = {
                 if = {
@@ -133,13 +133,8 @@ superior_firepower = {
     }
 
     # EFFECTS
-    category_line_artillery = {
-        soft_attack = 0.05
-    }
-    category_support_artillery = {
-        soft_attack = 0.05
-    }
-
+    army_strength_factor = 0.1
+    army_org_factor = -0.05
 
     milestones = {
         {
@@ -162,7 +157,7 @@ superior_firepower = {
         {
             #Artillery/Support
 
-            army_artillery_attack_factor = 0.05
+            # army_artillery_attack_factor = 0.05
 
             effect = {
                 if = {
@@ -249,7 +244,8 @@ grand_battleplan = {
 
     # EFFECTS
     
-    max_planning = 0.05
+    experience_loss_factor = -0.25
+    army_morale_factor = 0.1
 
     milestones = {
         {
@@ -288,7 +284,7 @@ grand_battleplan = {
         }
         {
             #Armor
-            max_planning_factor = 0.15
+            # max_planning_factor = 0.15
 
             effect = {
                 if = {
@@ -350,16 +346,13 @@ mass_assault = {
     }
 
     # EFFECTS
-    no_supply_grace = 48
-    out_of_supply_factor = -0.10
+    army_org_factor = 0.1
+    army_strength_factor = -0.05
     
 
     milestones = {
         {
             #Infantry
-            minimum_training_level = -0.25
-            land_reinforce_rate = 0.02
-            supply_consumption_factor = -0.05
 
             effect = {
                 if = {

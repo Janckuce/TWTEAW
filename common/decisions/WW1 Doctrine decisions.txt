@@ -1,0 +1,94 @@
+doctrine_decisions = {
+
+	field_engineering_doctrine = {
+		icon = GFX_decision_generic_research
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			date > 1914.9.15
+		}
+		visible	= {
+			date < 1914.9.15
+		}
+		complete_effect = {
+			set_sub_doctrine = field_engineering
+		}
+	}
+	field_engineering_doctrine_activation = {
+		icon = GFX_decision_generic_research
+		fire_only_once = no
+		activation = {
+			date > 1914.9.15
+		}
+		days_mission_timeout = 1
+		selectable_mission = no
+		allowed = {
+			always = yes
+		}
+		timeout_effect = {
+			set_sub_doctrine = field_engineering
+		}
+	}
+
+	frontline_artillery_doctrine = {
+		icon = GFX_decision_generic_research
+		fire_only_once = no
+
+		allowed = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		complete_effect = {
+			clr_country_flag = self_propelled_support
+			clr_country_flag = siege_artillery
+			clr_country_flag = infiltration_tactics
+			set_country_flag = frontline_artillery
+		}
+	}
+	2nd_doctrine_activation = {
+		icon = GFX_decision_generic_research
+		fire_only_once = no
+		activation = {
+			date > 1910.9.15
+		}
+		days_mission_timeout = 1
+		selectable_mission = no
+		allowed = {
+			always = yes
+		}
+		timeout_effect = {
+			if = {
+				limit = {
+					has_country_flag = frontline_artillery
+				}
+				set_sub_doctrine = anti_tank_frontline
+			}
+			else_if = {
+				limit = {
+					has_country_flag = self_propelled_support
+				}
+				set_sub_doctrine = self_propelled_support
+			}
+			else_if = {
+				limit = {
+					has_country_flag = siege_artillery
+				}
+				set_sub_doctrine = siege_artillery
+			}
+			else_if = {
+				limit = {
+					has_country_flag = infiltration_tactics
+				}
+				set_sub_doctrine = infiltration_tactics
+			}
+			else = {
+				add_stability = 0.05
+			}
+		}
+	}
+}

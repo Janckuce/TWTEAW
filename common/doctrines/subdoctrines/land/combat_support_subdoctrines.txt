@@ -1,52 +1,52 @@
-fire_concentration = {
-    track = combat_support
-    name = SUBDOCTRINE_FIRE_CONCENTRATION
-    description = SUBDOCTRINE_FIRE_CONCENTRATION_DESC
-    icon = GFX_doctrine_fire_concentration_medium
+# fire_concentration = {
+#     track = combat_support
+#     name = SUBDOCTRINE_FIRE_CONCENTRATION
+#     description = SUBDOCTRINE_FIRE_CONCENTRATION_DESC
+#     icon = GFX_doctrine_fire_concentration_medium
 
-    xp_cost = 20
-    xp_type = army
+#     xp_cost = 0
+#     xp_type = army
 
-    available = {
-        has_variable = infantry_milestone_var
-    }
+#     available = {
+#         has_variable = infantry_milestone_var
+#     }
 
-    # EFFECTS
-    enable_tactic = tactic_overwhelming_fire
+#     # EFFECTS
+#     enable_tactic = tactic_overwhelming_fire
 
-	artillery_brigade = {
-        default_morale = 0.02
-	}
+# 	artillery_brigade = {
+#         default_morale = 0.02
+# 	}
 
-	rewards = {
-        standing_barrage = {
-            category_line_artillery = {
-                max_organisation = 2
-            }
-        }
-        predicted_fire = {
-            category_line_artillery = {
-                breakthrough = 0.05
-                soft_attack = 0.05
-            }
-        }
-        artillery_groups = {
-            category_line_artillery = {
-                soft_attack = 0.1
-            }
-        }
-        weakpoint_studies = {
-            artillery_brigade = {
-                breakthrough = 0.15
-            }
-        }
-        dedicated_air_support = {
-            category_line_artillery = {
-                max_organisation = 3
-            }
-        }
-    }
-}
+# 	rewards = {
+#         standing_barrage = {
+#             category_line_artillery = {
+#                 max_organisation = 2
+#             }
+#         }
+#         predicted_fire = {
+#             category_line_artillery = {
+#                 breakthrough = 0.05
+#                 soft_attack = 0.05
+#             }
+#         }
+#         artillery_groups = {
+#             category_line_artillery = {
+#                 soft_attack = 0.1
+#             }
+#         }
+#         weakpoint_studies = {
+#             artillery_brigade = {
+#                 breakthrough = 0.15
+#             }
+#         }
+#         dedicated_air_support = {
+#             category_line_artillery = {
+#                 max_organisation = 3
+#             }
+#         }
+#     }
+# }
 
 anti_tank_frontline = {
     track = combat_support
@@ -54,7 +54,7 @@ anti_tank_frontline = {
     description = SUBDOCTRINE_ANTI_TANK_FRONT_DESC
     icon = GFX_doctrine_assault_infantry_medium
 
-    xp_cost = 20
+    xp_cost = 0
     xp_type = army
 
     available = {
@@ -63,16 +63,16 @@ anti_tank_frontline = {
 
 
     # PREVIOUS DOCTRINE LEGACY
-    enable_tactic = tactic_overwhelming_fire
-    artillery_brigade = {
-        breakthrough = 0.25
-        default_morale = 0.02
-    }
-    category_line_artillery = {
-        max_organisation = 5
-        soft_attack = 0.15
-        breakthrough = 0.05
-    }
+    # enable_tactic = tactic_overwhelming_fire
+    # artillery_brigade = {
+    #     breakthrough = 0.25
+    #     default_morale = 0.02
+    # }
+    # category_line_artillery = {
+    #     max_organisation = 5
+    #     soft_attack = 0.15
+    #     breakthrough = 0.05
+    # }
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
@@ -427,7 +427,7 @@ self_propelled_support = {
     description = SUBDOCTRINE_SELF_PROPELLED_SUPPORT_DESC
     icon = GFX_doctrine_self_propelled_support_medium
 
-    xp_cost = 20
+    xp_cost = 0
     xp_type = army
 
     available = {
@@ -445,16 +445,16 @@ self_propelled_support = {
     }
 
     # PREVIOUS DOCTRINE LEGACY
-    enable_tactic = tactic_overwhelming_fire
-    artillery_brigade = {
-        breakthrough = 0.25
-        default_morale = 0.02
-    }
-    category_line_artillery = {
-        max_organisation = 5
-        soft_attack = 0.15
-        breakthrough = 0.05
-    }
+    # enable_tactic = tactic_overwhelming_fire
+    # artillery_brigade = {
+    #     breakthrough = 0.25
+    #     default_morale = 0.02
+    # }
+    # category_line_artillery = {
+    #     max_organisation = 5
+    #     soft_attack = 0.15
+    #     breakthrough = 0.05
+    # }
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
@@ -508,7 +508,7 @@ siege_artillery = {
     description = SUBDOCTRINE_SIEGE_ARTILLERY_DESC
     icon = GFX_doctrine_siege_artillery_medium
 
-    xp_cost = 20
+    xp_cost = 0
     xp_type = army
 
     available = {
@@ -520,16 +520,16 @@ siege_artillery = {
     }
 
     # PREVIOUS DOCTRINE LEGACY
-    enable_tactic = tactic_overwhelming_fire
-    artillery_brigade = {
-        breakthrough = 0.25
-        default_morale = 0.02
-    }
-    category_line_artillery = {
-        max_organisation = 5
-        soft_attack = 0.15
-        breakthrough = 0.05
-    }
+    # enable_tactic = tactic_overwhelming_fire
+    # artillery_brigade = {
+    #     breakthrough = 0.25
+    #     default_morale = 0.02
+    # }
+    # category_line_artillery = {
+    #     max_organisation = 5
+    #     soft_attack = 0.15
+    #     breakthrough = 0.05
+    # }
     # PREVIOUS DOCTRINE LEGACY
 
     rewards = {
@@ -566,6 +566,55 @@ siege_artillery = {
 			heavy_artillery_brigade = {
                 maximum_speed = 0.33
             }
+        }
+    }
+}
+
+infiltration_tactics = {
+    track = combat_support
+    name = SUBDOCTRINE_INFILTRATION_TACTICS
+    description = SUBDOCTRINE_INFILTRATION_TACTICS_DESC
+    icon = GFX_doctrine_infiltration_assault_medium
+    xp_cost = 0
+    xp_type = army
+
+    available = {
+        has_variable = infantry_milestone_var
+    }
+
+    # EFFECTS
+
+    # PREVIOUS DOCTRINE LEGACY
+    # training_time_army_factor = -0.4
+    # enable_tactic = tactic_delay
+    # dig_in_speed_factor = 0.50
+    # enable_tactic = tactic_shock
+    # enable_tactic = tactic_ambush
+    # enable_tactic = tactic_breakthrough
+    # enable_tactic = tactic_blitz
+    # special_forces_min = 60
+    # PREVIOUS DOCTRINE LEGACY
+
+    rewards = {
+        infiltration_assault = {
+            special_forces_min = 50
+            enable_tactic = tactic_planned_attack
+        }
+        nightly_assaults = {
+            special_forces_no_supply_grace = 120
+	        enable_tactic = tactic_unexpected_thrust
+        }
+        self_sustaining_infiltration_units = {
+            supply_consumption_factor = -0.05
+            out_of_supply_factor = -0.25
+        }
+        terrain_and_situation_assessment = {
+            special_forces_min = 50
+            river_crossing_factor = -0.50
+        }
+        infiltration_in_depth = {
+            special_forces_min = 50
+            special_forces_out_of_supply_factor = -0.3
         }
     }
 }

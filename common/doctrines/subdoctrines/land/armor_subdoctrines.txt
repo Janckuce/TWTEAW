@@ -6,14 +6,14 @@ last_stand = {
     description = SUBDOCTRINE_LAST_STAND_DESC
     icon = GFX_doctrine_last_stand_medium
     #TODO: Add trigger tag for surrender progress
-    xp_cost = 20
+    xp_cost = 0
     xp_type = army
 
     available = {
         has_variable = support_milestone_var
     }
     # EFFECTS
-    conscription = 0.02
+    conscription = 0.01
     # army_strength_factor = 0.15
 
 
@@ -29,16 +29,16 @@ last_stand = {
         }
 
         pocket_consolidation = {
-            pocket_penalty = -0.66
+            pocket_penalty = -0.5
             no_supply_grace = 72
         }
         digging_in = {
             land_reinforce_rate = 0.05
-            max_dig_in = 3
+            equipment_capture_factor = 0.1
+            # max_dig_in = 3
             # bunker_max_level_terrain_limit = 2
         }
         stocking_up = {
-            equipment_capture_factor = 0.1
             land_night_attack = 0.10
         }
         breaking_out = {
@@ -54,14 +54,14 @@ guerilla_war = {
     description = SUBDOCTRINE_GUERILLA_WAR_DESC
     icon = GFX_doctrine_guerilla_warfare_medium
     
-    xp_cost = 20
+    xp_cost = 0
     xp_type = army
 
     available = {
         has_variable = support_milestone_var
     }
 
-    army_org_regain = 0.50
+    conscription = 0.01
     # PREVIOUS DOCTRINE LEGACY
     # bunker_max_level_terrain_limit = 5 
     # state_production_speed_supply_node_factor = 1
@@ -70,6 +70,7 @@ guerilla_war = {
 
     rewards = {
         catch_and_seize = {
+            army_org_regain = 0.50
             max_planning = 0.05
         }
         galvanize_support = {

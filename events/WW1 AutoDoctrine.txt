@@ -1,66 +1,92 @@
-add_namespace = ww1_doctrines
-add_namespace = ww1_fortification
+# add_namespace = ww1_doctrines
+# add_namespace = ww1_fortification
 
-#France annexes Morocco, do we take the north?
-country_event = {
-	id = ww1_doctrines.1
-	title = ww1_doctrines.1.t
-	desc = ww1_doctrines.1_desc
-	picture = GFX_news_event_001
+# #France annexes Morocco, do we take the north?
+# country_event = {
+# 	id = ww1_doctrines.1
+# 	title = ww1_doctrines.1.t
+# 	desc = ww1_doctrines.1_desc
+# 	picture = GFX_news_event_001
 	
-	major = no
+# 	major = no
 
-	# is_triggered_only = yes
-	fire_only_once = yes
+# 	# is_triggered_only = yes
+# 	fire_only_once = yes
 
-	trigger = {
-		has_completed_track = infantry
-	}
+# 	trigger = {
+# 		has_completed_track = infantry
+# 	}
 
-	option = {
-		name = ww1_fortification.1.a
-		set_sub_doctrine = fire_concentration
-	}
-}
+# 	option = {
+# 		name = ww1_fortification.1.a
+# 		if = {
+# 			limit = {
+# 				has_country_flag = frontline_artillery
+# 			}
+# 			set_sub_doctrine = anti_tank_frontline
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_country_flag = self_propelled_support
+# 			}
+# 			set_sub_doctrine = self_propelled_support
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_country_flag = siege_artillery
+# 			}
+# 			set_sub_doctrine = siege_artillery
+# 		}
+# 		else_if = {
+# 			limit = {
+# 				has_country_flag = infiltration_tactics
+# 			}
+# 			set_sub_doctrine = infiltration_tactics
+# 		}
+# 		else = {
+# 			add_stability = 0.05
+# 		}
+# 	}
+# }
 
-country_event = {
-	id = ww1_doctrines.2
-	title = ww1_doctrines.2.t
-	desc = ww1_doctrines.2_desc
-	picture = GFX_news_event_001
+# country_event = {
+# 	id = ww1_doctrines.2
+# 	title = ww1_doctrines.2.t
+# 	desc = ww1_doctrines.2_desc
+# 	picture = GFX_news_event_001
 	
-	major = no
+# 	major = no
 
-	# is_triggered_only = yes
-	fire_only_once = yes
+# 	# is_triggered_only = yes
+# 	fire_only_once = yes
 
-	trigger = {
-		has_completed_track = combat_support
-	}
+# 	trigger = {
+# 		has_completed_track = combat_support
+# 	}
 
-	option = {
-		name = ww1_fortification.1.a
-		set_sub_doctrine = defensive_postures
-	}
-}
+# 	option = {
+# 		name = ww1_fortification.1.a
+# 		set_sub_doctrine = last_stand
+# 	}
+# }
 
-country_event = {
-	id = ww1_fortification.1
-	title = ww1_fortification.1.t
-	desc = ww1_fortification.1_desc
-	picture = GFX_news_event_001
+# country_event = {
+# 	id = ww1_fortification.1
+# 	title = ww1_fortification.1.t
+# 	desc = ww1_fortification.1_desc
+# 	picture = GFX_news_event_001
 	
-	major = no
+# 	major = no
 
-	# is_triggered_only = yes
-	fire_only_once = yes
+# 	# is_triggered_only = yes
+# 	fire_only_once = yes
 
-	trigger = {
-		date > 1914.9.15
-	}
+# 	trigger = {
+# 		date > 1914.9.15
+# 	}
 
-	option = {
-		name = ww1_fortification.1.a
-		set_sub_doctrine = field_engineering
-	}
-}
+# 	option = {
+# 		name = ww1_fortification.1.a
+# 		set_sub_doctrine = field_engineering
+# 	}
+# }
