@@ -78,23 +78,23 @@ anti_tank_frontline = {
     rewards = {
         pakfront = {
             category_line_artillery = {
+                soft_attack = 0.10
                 default_morale = 0.02
-                max_strength = 2
             }
         }
         emplacement_rotation = {
             category_line_artillery = {
-                soft_attack = 0.15
+                breakthrough = 0.25
             }
         }
         weakpoint_studies = {
             category_line_artillery = {
-                max_strength = 2
+                max_strength = 3
             }
         }
         offensive_deployments = {
             category_line_artillery = {
-                breakthrough = 0.25
+                soft_attack = 0.10
             }
         }
         assault_anti_tank = {

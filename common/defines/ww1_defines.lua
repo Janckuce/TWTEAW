@@ -66,7 +66,7 @@ NDefines.NCountry.SPECIAL_FORCES_CAP_BASE = 0
 NDefines.NBuildings.MAX_SHARED_SLOTS = 36 
 
 NDefines.NDoctrines.MASTERY_BANK_MAX = 120.0                                            -- The maximum amount of mastery that can be banked
-NDefines.NDoctrines.MIN_MASTERY_GAIN_PER_DAY = 0.334
+NDefines.NDoctrines.MIN_MASTERY_GAIN_PER_DAY = 0.667 -- 0.334
 NDefines.NDoctrines.BASE_MASTERY_GAIN_TARGET_MANPOWER = 40000
 NDefines.NDoctrines.TRAINING_MASTERY_GAIN_FACTOR = 0.001
 NDefines.NDoctrines.MILITARY_ATTACHE_MASTERY_TRANSFER_FACTOR = 0

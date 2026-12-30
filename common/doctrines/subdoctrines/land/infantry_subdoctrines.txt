@@ -159,7 +159,7 @@ large_unit_tactics = {
         }
         unit_knowledge_sharing = {
             category_all_infantry = {
-                experience_loss_factor = -0.1
+                experience_loss_factor = -0.01
             }
         }
         large_front_offensive = {
@@ -225,8 +225,8 @@ assault_infantry = {
             }
         }
         integrated_support_batteries = {
-            category_all_infantry = {   
-                max_strength = 3
+            category_all_infantry = {
+                maximum_speed = 0.34
             }
         }
         breakthrough_fireteams = {
@@ -235,7 +235,7 @@ assault_infantry = {
             }
         }
         assault_detachments = {
-            army_infantry_attack_factor = 0.10
+            army_infantry_attack_factor = 0.05
         }
     }
 }
