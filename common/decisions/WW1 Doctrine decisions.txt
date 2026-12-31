@@ -78,7 +78,7 @@ doctrine_decisions = {
 		}
 	}
 
-	2nd_doctrine_activation = {
+	a2nd_doctrine_activation = {
 		icon = GFX_decision_generic_research
 		fire_only_once = yes
 		activation = {
@@ -150,24 +150,6 @@ doctrine_decisions = {
 		}
 	}
 
-	# doctrine_decision_spacer = {
-	# 	icon = GFX_decision_generic_research
-	# 	fire_only_once = yes
-
-	# 	allowed = {
-	# 		always = yes
-	# 	}
-	# 	available = {
-	# 		always = no
-	# 	}
-	# 	visible	= {
-	# 		always = yes
-	# 	}
-	# 	complete_effect = {
-	# 		# set_sub_doctrine = field_engineering
-	# 	}
-	# }
-
 	last_defense_doctrine = {
 		icon = GFX_decision_generic_fortification
 		fire_only_once = no
@@ -198,7 +180,7 @@ doctrine_decisions = {
 			set_country_flag = final_offensive
 		}
 	}
-	3nd_doctrine_activation = {
+	a3nd_doctrine_activation = {
 		icon = GFX_decision_generic_research
 		fire_only_once = yes
 		activation = {
