@@ -18,34 +18,36 @@ field_engineering = {
             bunker_max_level_terrain_limit = 1
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
+            enable_tactic = tactic_ambush
         }
         sapper_fieldcraft = {
             bunker_max_level_terrain_limit = 1
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
+            enable_tactic = tactic_delay
         }
         engineerdug_gun_emplacements = {
             bunker_max_level_terrain_limit = 1
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
+            enable_tactic = tactic_overwhelming_fire
         }
         smoke_projector_training = {
             bunker_max_level_terrain_limit = 1
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
+            enable_tactic = tactic_shock
         }
         charge_and_flame = {
             bunker_max_level_terrain_limit = 1
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
-            # enable_building = {
-            #     building = air_base
-            #     level = 3
-            # }
+            enable_tactic = tactic_breakthrough
         }
         charge_and_flame = {
 			state_production_speed_supply_node_factor = 0.20
 			state_production_speed_rail_way_factor = 0.20
+            enable_tactic = tactic_blitz
         }
         charge_and_flame = {
 			state_production_speed_supply_node_factor = 0.20
